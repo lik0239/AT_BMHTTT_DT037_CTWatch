@@ -1,0 +1,56 @@
+{
+  "config_sha256": "5a4f399628aca3448e37d87e61e7f5227e6ae53addd81c999f3e05fdbff97699",
+  "segments": {
+    "argon2026h2-dev1": {
+      "log": "Google Argon2026h2",
+      "url": "https://ct.googleapis.com/logs/us1/argon2026h2/",
+      "start": 3440472943,
+      "end": 3440477942,
+      "rows": 5000,
+      "parse_errors": 0,
+      "precert_ratio": 0.5426,
+      "unique_dns_names": 7479,
+      "ct_time_min": "2026-10-17T14:24:15.413000+00:00",
+      "ct_time_max": "2026-10-17T14:27:43.935000+00:00",
+      "entries_sha256": "3cdfd9b5eab61b2a6802a847a493aa937c8aa133bbd18c0414d3b8982ad46a25",
+      "file": "argon2026h2-dev1.parquet",
+      "file_sha256": "1e0667cef3c47609844c4302a2d69a42d255f1ffbf6891bd39a406da927d4352",
+      "fetched_at": "2026-10-19T12:12:12+00:00",
+      "seconds": 35.0
+    },
+    "nimbus2026-dev1": {
+      "log": "Cloudflare Nimbus2026",
+      "url": "https://ct.cloudflare.com/logs/nimbus2026/",
+      "start": 6698943878,
+      "end": 6698948877,
+      "rows": 5000,
+      "parse_errors": 0,
+      "precert_ratio": 0.8564,
+      "unique_dns_names": 4782,
+      "ct_time_min": "2026-10-18T07:52:38.825000+00:00",
+      "ct_time_max": "2026-10-18T07:54:43.655000+00:00",
+      "entries_sha256": "2777f056fb5967595addfbffc6f2573f26f8a82b68dd2f22cb1b9fcf42ff884a",
+      "file": "nimbus2026-dev1.parquet",
+      "file_sha256": "3625e08d126b499522651c07ca350e371b9d23e9949d946382e0420af5509e56",
+      "fetched_at": "2026-10-19T12:12:16+00:00",
+      "seconds": 3.9
+    },
+    "elephant2026h2-dev1": {
+      "log": "Sectigo Elephant2026h2",
+      "url": "https://elephant2026h2.ct.sectigo.com/",
+      "start": 2040474309,
+      "end": 2040479308,
+      "rows": 5000,
+      "parse_errors": 0,
+      "precert_ratio": 0.9292,
+      "unique_dns_names": 7093,
+      "ct_time_min": "2026-10-17T20:14:17.412000+00:00",
+      "ct_time_max": "2026-10-17T20:16:43.117000+00:00",
+      "entries_sha256": "9b556765a86338ab9f52f067574c25158ac64bdae61a7775823e868b583f3869",
+      "file": "elephant2026h2-dev1.parquet",
+      "file_sha256": "df814db1f727e01f6fd7f1a66bde08daf572c92cea0ebec81be966ca7f90eb97",
+      "fetched_at": "2026-10-19T12:12:34+00:00",
+      "seconds": 18.0
+    }
+  }
+}

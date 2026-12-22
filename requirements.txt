@@ -1,0 +1,12 @@
+requests
+idna
+cryptography
+tldextract
+rapidfuzz
+confusable_homoglyphs
+pandas
+pyarrow
+matplotlib
+streamlit
+pytest
+tqdm

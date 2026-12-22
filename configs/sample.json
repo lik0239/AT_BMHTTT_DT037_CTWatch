@@ -1,0 +1,102 @@
+{
+  "created_at": "2026-10-19T12:02:54+00:00",
+  "log_list": {
+    "file": "data/raw/log_list_v3.json",
+    "sha256": "2200b8218835cb2cf44b27c08d46308e5aba7bf5e66b98ac7c598e5fad0a3988",
+    "version": "95.3",
+    "log_list_timestamp": "2026-10-17T13:37:58Z"
+  },
+  "segment_size": 10000,
+  "logs": [
+    {
+      "name": "Google Argon2026h2",
+      "operator": "Google",
+      "url": "https://ct.googleapis.com/logs/us1/argon2026h2/",
+      "log_id": "1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMXwMjFaXc=",
+      "state": "usable",
+      "sth_at_plan": {
+        "tree_size": 3444958519,
+        "timestamp": 1792411313444,
+        "sha256_root_hash": "p9t5yfgFVDthSt6Ho/qfY/AY8KvNJW1JkePJbFWiy68=",
+        "tree_head_signature": "BAMARzBFAiAbrwsHRcLkWYjT2kzcportrX9CmQ3lLqNRv1vMkIFRfgIhAIpn3fZ7iCzEC8Ss13TBIc9GM5N5YbSmaUZLn+1jqybK"
+      },
+      "segments": [
+        {
+          "id": "argon2026h2-s1",
+          "start": 3441958519,
+          "end": 3441968518
+        },
+        {
+          "id": "argon2026h2-s2",
+          "start": 3443458519,
+          "end": 3443468518
+        },
+        {
+          "id": "argon2026h2-s3",
+          "start": 3444758519,
+          "end": 3444768518
+        }
+      ]
+    },
+    {
+      "name": "Cloudflare Nimbus2026",
+      "operator": "Cloudflare",
+      "url": "https://ct.cloudflare.com/logs/nimbus2026/",
+      "log_id": "yzj3FYl8hKFEX1vB3fvJbvKaWc1HCmkFhbDLFMMUWOc=",
+      "state": "usable",
+      "sth_at_plan": {
+        "tree_size": 6703443878,
+        "timestamp": 1792410154272,
+        "sha256_root_hash": "np+XwUMB6zH1gW1w3IHSt4MDSIWJxkeC4HWxf5JPsLE=",
+        "tree_head_signature": "BAMASDBGAiEAiCwQVPgcWU6ASSHkprKM2Eg6w8yPO6Y4SphDpr6QM1wCIQDgeWtQ27sQ0kYSc9HAQ1ITjhU9K8oj0dCC6dUOTwMvtA=="
+      },
+      "segments": [
+        {
+          "id": "nimbus2026-s1",
+          "start": 6700443878,
+          "end": 6700453877
+        },
+        {
+          "id": "nimbus2026-s2",
+          "start": 6701943878,
+          "end": 6701953877
+        },
+        {
+          "id": "nimbus2026-s3",
+          "start": 6703243878,
+          "end": 6703253877
+        }
+      ]
+    },
+    {
+      "name": "Sectigo Elephant2026h2",
+      "operator": "Sectigo",
+      "url": "https://elephant2026h2.ct.sectigo.com/",
+      "log_id": "r2eIO1ewTt2Pptl+9i6o64EKx3Fg8CReVdYML+eFhzo=",
+      "state": "usable",
+      "sth_at_plan": {
+        "tree_size": 2044967509,
+        "timestamp": 1792411331573,
+        "sha256_root_hash": "5FiPLf4ypw3DX4Xi/gAuMU1tS1XJ7+zZt7YbC04k/QE=",
+        "tree_head_signature": "BAMARzBFAiEAkHvZWPKFahBS4yOgvwcNlzFUzihXUC1YLGsWo6bhEmkCIBucP3NoW1LlVd85Hk+82TvxV+HUMSkXqlyCj9sjERKx"
+      },
+      "segments": [
+        {
+          "id": "elephant2026h2-s1",
+          "start": 2041967509,
+          "end": 2041977508
+        },
+        {
+          "id": "elephant2026h2-s2",
+          "start": 2043467509,
+          "end": 2043477508
+        },
+        {
+          "id": "elephant2026h2-s3",
+          "start": 2044767509,
+          "end": 2044777508
+        }
+      ]
+    }
+  ]
+}

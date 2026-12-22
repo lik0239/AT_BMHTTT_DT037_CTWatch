@@ -1,0 +1,25 @@
+{
+  "taus_from_dev": {
+    "baseline": 0.6666666666666667,
+    "ctwatch": 0.75,
+    "abl_no_skeleton": 0.75,
+    "abl_no_token": 0.75,
+    "abl_no_subdomain": 0.8333333333333334,
+    "abl_no_context": 0.75,
+    "abl_no_shortguard": 0.6666666666666667
+  },
+  "ap_diff_ctwatch_minus_baseline": {
+    "point": 0.5082682149658035,
+    "ci95": [
+      0.4676917401492785,
+      0.546907185187925
+    ],
+    "bootstrap": 1000,
+    "seed": 0
+  },
+  "environment": {
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD"
+  }
+}

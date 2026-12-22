@@ -1,0 +1,11 @@
+registered_domain,brand,score,reason,example_fqdn,n_fqdn,first_ct_ms,scored_at,time_to_alert_s
+microsoft-int.com,microsoft,0.9,token,auto-s1289263mzi8-pbi-kv-httpszonec1.zc1.w.api.fabric.microsoft-int.com,4,1792412531037,1792412718.1314409,187.09444093704224
+largo-finance.com,binance,0.8,token_fuzzy,largo-finance.com,2,1792412646452,1792412718.1314409,71.67944097518921
+chatgpt.site,apple,0.8,subdomain+tld,fabled-apple-4531.chatgpt.site,1,1792412653106,1792412846.0949235,192.9889235496521
+pineapple-a6h.pages.dev,apple,0.8,substring,pineapple-a6h.pages.dev,1,1792412776612,1792412846.0949235,69.48292350769043
+microsoft-int.com,microsoft,0.9,token,auto-s1083419vzi7-pbi-kv-httpszonee8.ze8.w.api.fabric.microsoft-int.com,24,1792412806315,1792412974.2924345,167.97743439674377
+metamark.lt,metamask,0.875,edit_skel(d=1),www.metamark.lt,1,1792412892150,1792412974.2924345,82.1424343585968
+sylu.net,outlook,0.75,subdomain,outlook.sylu.net,1,1792412929488,1792412974.2924345,44.80443453788757
+microsoft-falcon.net,microsoft,0.9,token,thuban-profiling.cluster-local.microsoft-falcon.net,3,1792413021048,1792413085.1605787,64.11257863044739
+microsoft-int.com,microsoft,0.9,token,auto-s2852035p101-pbi-kv-httpszoneb9.zb9.w.api.fabric.microsoft-int.com,4,1792412990111,1792413085.1605787,95.04957866668701
+antimoney-laundering.org,paypal,0.75,subdomain,73a2370016b7.atlassian.paypal-offers.antimoney-laundering.org,1,1792412960230,1792413085.1605787,124.93057870864868

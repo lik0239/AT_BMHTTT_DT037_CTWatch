@@ -1,0 +1,98 @@
+registered_domain,label,fp_category,note
+telegram.kz,unclear,,trùng tên thương hiệu khác TLD; có thể là site cộng đồng địa phương
+passwordreset-microsoft-account.ph,suspicious,,ghép microsoft + password reset/account
+facebook-customer-support-webinar-ks.ph,suspicious,,ghép facebook + customer support
+icloud-recover.sa.com,suspicious,,icloud + recover trên hậu tố dùng chung sa.com
+facebook-login-feedback-delete.ph,suspicious,,facebook + login
+microsoft-falcon.net,benign,brand_owned,hạ tầng nội bộ (redteamfleet/cluster-local) – nhiều khả năng của Microsoft
+facebook-cash-pro-trade.ph,suspicious,,facebook + cash/trade (mồi đầu tư)
+studio--binance-data-lab.us-central1.hosted.app,unclear,,ứng dụng Firebase Studio đặt tên binance
+facebook-prime-wealth-prosperity-union-eu.ph,suspicious,,facebook + wealth (mồi đầu tư)
+facebook-subscription-awardsce.ph,suspicious,,facebook + subscription/awards
+barbiemaguire9icloud.com,unclear,,chuỗi tên người + icloud
+instagram-center-bestpractices-asia.ph,suspicious,,instagram + center
+google-kasih-dulu-naik.pages.dev,unclear,,trang pages.dev dùng tên google (spam/SEO)
+microsoft-int.com,benign,brand_owned,hạ tầng Fabric/Power BI của Microsoft chưa có trong allowlist
+facebook-build-verified.com,suspicious,,facebook + verified (mồi tích xanh)
+cari-di-google-idamantoto.pages.dev,unclear,,spam SEO cờ bạc dùng chữ google
+squeake-google.direct.quickconnect.to,benign,user_named_service,tên thiết bị người dùng đặt trên Synology QuickConnect
+facebook-fanpage-clickvalue.ph,suspicious,,facebook + fanpage
+facebookloginaccountcheck.ph,suspicious,,facebook + login + account
+w3bcloud.info,benign,dictionary_collision,web cloud – trùng từ thông dụng cloud
+spyinstagram.site,suspicious,,lạm dụng thương hiệu (dịch vụ theo dõi tài khoản)
+finance91-cum71.sbs,benign,dictionary_collision,finance gần binance (d=1)
+ncloud.me,benign,other_company,Naver Cloud / dịch vụ cloud khác
+cloud.ec,benign,dictionary_collision,cloud gần icloud (d=1)
+micloud.eu.org,benign,other_company,Mi Cloud (Xiaomi) – thương hiệu khác
+appler.now.sh,unclear,,apple + r trên nền tảng now.sh
+telegramww.org,suspicious,,telegram + ww (typo/combosquat)
+chatgpt.site,benign,random_words,chuỗi ngẫu nhiên fabled-apple-2761 do nền tảng tự sinh
+googleapi24.com,suspicious,,giả googleapis
+googleplaymx.com,suspicious,,google play + mx
+manualdefacebook.ph,unclear,,hướng dẫn facebook – nội dung chưa rõ
+primecoinbase-extension.pages.dev,suspicious,,coinbase + extension trên pages.dev (mô típ ví giả)
+appleapps-istore.workers.dev,suspicious,,apple + istore trên workers.dev
+faicloud.org,benign,dictionary_collision,chứa cloud
+devapicloud.zone,benign,dictionary_collision,dev api cloud
+nibseyefuls0kicloud.com,unclear,,chuỗi ngẫu nhiên chứa icloud
+omni-productionsteam.com,benign,dictionary_collision,production team chứa chuỗi steam
+telegramproxy.com,unclear,,dịch vụ proxy Telegram – lạm dụng tên nhưng không chắc mạo danh
+denali-finance.com,benign,dictionary_collision,finance gần binance
+betflix6789-auto.com,benign,other_company,thương hiệu cờ bạc betflix (không mạo danh netflix trực tiếp)
+alfred.monster,unclear,,steam.alfred.monster – subdomain đặt tên steam
+nellcloudy.club,benign,dictionary_collision,chứa cloud
+hellenicloud.com,benign,dictionary_collision,hellenic cloud
+jacv-finance.pages.dev,benign,dictionary_collision,finance gần binance
+xiaoyu-facai-cloudflare-demo.workers.dev,benign,folding_artifact,"facai-cloudflare sau khi bỏ '-' và gấp i->l tạo ra chuỗi con lcloud"
+rkcomputer.top,unclear,,netflix.rkcomputer.top – có thể dịch vụ IPTV
+us-gov-west-1-amazonaws.com,suspicious,,tên miền đăng ký giả cấu trúc amazonaws.com
+whatsapp-13n.pages.dev,benign,folding_artifact,"whatsapp-13n gấp 1->l, 3->e thành ...appleen"
+huaqicloud.com,benign,dictionary_collision,chứa cloud
+cdninstagram.com,benign,brand_owned,CDN chính chủ của Instagram (Meta) chưa có trong allowlist
+instarem.com,benign,other_company,công ty fintech Instarem
+aaibank.com,benign,other_company,ngân hàng khác (gần agribank d=2)
+anti-money-laundering.org,benign,content_reference,tập nội dung nhắc tới paypal
+grok.me,benign,random_words,chuỗi ngẫu nhiên ever-apple-sand-sand
+glbank.com,benign,other_company,ngân hàng khác (gần agribank d=2)
+okswingers.net,benign,service_subdomain,subdomain dịch vụ tích hợp telegram
+boarsheaddeli.com,unclear,,mail-us-paypal – subdomain lạ trên domain cửa hàng
+azteksales.com,benign,service_subdomain,outlook.<công ty> – cấu hình mail doanh nghiệp
+teonana.de,unclear,,www.steam.teonana.de
+xelvoraexpand.com.tr,unclear,,google.<domain lạ>
+shapewearbestoffers.com,benign,service_subdomain,apple-pay-test – thử tích hợp Apple Pay
+antimoney-laundering.org,benign,content_reference,tập nội dung nhắc tới paypal
+tyu.im,benign,service_subdomain,outlook.<domain>
+flowers-to-the-world.com,benign,ct_monitoring_test,tên kiểm thử CT (google_argon2026h2)
+morinpoint.my.id,unclear,,google.<domain cá nhân>
+morinlogic.biz.id,unclear,,google.<domain cá nhân>
+vodar.app,unclear,,google.<domain>
+zano.click,benign,short_brand_noise,zano gần zalo (d=1)
+mooo.com,benign,short_brand_noise,dịch vụ DNS động mooo.com
+biv.run,benign,short_brand_noise,biv gần bidv
+vim.cat,benign,short_brand_noise,vim gần vib
+vim.com,benign,short_brand_noise,vim gần vib
+vbi.uk,benign,short_brand_noise,vbi gần vib
+acc.careers,benign,short_brand_noise,acc gần acb
+ahl.com.ng,benign,short_brand_noise,ahl gần dhl
+veb.mk,benign,short_brand_noise,veb gần vib
+vif.ae,benign,short_brand_noise,vif gần vib
+dh2.io,benign,short_brand_noise,dh2 gần dhl
+xn--trauercaf-momo-jkb.de,benign,other_company,quán cà phê tại Đức tên momo
+device-9066862c-812a-4370-8f67-ae54acb0781f.remotewd.com,benign,random_hex,acb trong chuỗi hex UUID
+us-west-2.aws.snowflake.app,benign,random_hex,acb trong chuỗi hex
+dyingbirds.com,benign,random_hex,acb trong chuỗi hex
+a2z.org.cn,benign,random_hex,acb trong UUID (hạ tầng Amazon)
+aws.dev,benign,random_hex,acb trong UUID (hạ tầng Amazon)
+us-west-2.aws.privatelink.snowflake.app,benign,random_hex,acb trong chuỗi hex
+m0me.uk,benign,short_brand_noise,m0me gần momo sau gấp 0->o
+netcraze.io,benign,random_hex,acb trong chuỗi hex
+mongodb-dev.net,benign,random_hex,acb trong chuỗi hex
+radiantlock.org,benign,random_hex,acb trong chuỗi hex
+cloudflaressl.com,benign,random_hex,acb trong chuỗi hex
+zai.co.jp,benign,short_brand_noise,zai gần zalo sau gấp i->l
+zweitarbeitsvermittlung.de,benign,random_hex,acb trong UUID
+sovcloud-core.fr,benign,random_hex,acb trong chuỗi hex
+ui.direct,benign,random_hex,acb trong chuỗi hex
+d21.online,benign,short_brand_noise,d21 gần dhl sau gấp 1->l
+dti.net,benign,short_brand_noise,dti gần dhl sau gấp i->l
+v13.zip,benign,short_brand_noise,v13 gần vib sau gấp

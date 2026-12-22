@@ -1,0 +1,72 @@
+{
+  "created_at": "2026-10-19T12:11:34+00:00",
+  "log_list": {
+    "file": "data/raw/log_list_v3.json",
+    "sha256": "2200b8218835cb2cf44b27c08d46308e5aba7bf5e66b98ac7c598e5fad0a3988",
+    "version": "95.3",
+    "log_list_timestamp": "2026-10-17T13:37:58Z"
+  },
+  "segment_size": 5000,
+  "logs": [
+    {
+      "name": "Google Argon2026h2",
+      "operator": "Google",
+      "url": "https://ct.googleapis.com/logs/us1/argon2026h2/",
+      "log_id": "1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMXwMjFaXc=",
+      "state": "usable",
+      "sth_at_plan": {
+        "tree_size": 3444972943,
+        "timestamp": 1792411830245,
+        "sha256_root_hash": "JKkiTkEza7LmKmW5+qUFng/1a7HXJuc0Vx0u0cBTgQo=",
+        "tree_head_signature": "BAMARzBFAiEAxCJpVNpMl4WWr6/DNccStY7tjz6u0MErG++/RbJlockCIGYOT0kI/4KdhMWxIMcJSjlXTGMRqkGrJLEqHUpSHCji"
+      },
+      "segments": [
+        {
+          "id": "argon2026h2-dev1",
+          "start": 3440472943,
+          "end": 3440477942
+        }
+      ]
+    },
+    {
+      "name": "Cloudflare Nimbus2026",
+      "operator": "Cloudflare",
+      "url": "https://ct.cloudflare.com/logs/nimbus2026/",
+      "log_id": "yzj3FYl8hKFEX1vB3fvJbvKaWc1HCmkFhbDLFMMUWOc=",
+      "state": "usable",
+      "sth_at_plan": {
+        "tree_size": 6703443878,
+        "timestamp": 1792410154272,
+        "sha256_root_hash": "np+XwUMB6zH1gW1w3IHSt4MDSIWJxkeC4HWxf5JPsLE=",
+        "tree_head_signature": "BAMASDBGAiEAiCwQVPgcWU6ASSHkprKM2Eg6w8yPO6Y4SphDpr6QM1wCIQDgeWtQ27sQ0kYSc9HAQ1ITjhU9K8oj0dCC6dUOTwMvtA=="
+      },
+      "segments": [
+        {
+          "id": "nimbus2026-dev1",
+          "start": 6698943878,
+          "end": 6698948877
+        }
+      ]
+    },
+    {
+      "name": "Sectigo Elephant2026h2",
+      "operator": "Sectigo",
+      "url": "https://elephant2026h2.ct.sectigo.com/",
+      "log_id": "r2eIO1ewTt2Pptl+9i6o64EKx3Fg8CReVdYML+eFhzo=",
+      "state": "usable",
+      "sth_at_plan": {
+        "tree_size": 2044974309,
+        "timestamp": 1792411848418,
+        "sha256_root_hash": "tYQWSpCnRYvE4shJdX9irYLXf4Rzk7T/GsUDVXUmCXM=",
+        "tree_head_signature": "BAMASDBGAiEAlX5bJnEJRxDO0hwF2yN6J35jwMxJcXfco+5FnZLG60YCIQCCEg/O9DemKQi9gF6M1NHxLUlw/fJKhYum67ihJOUJ8w=="
+      },
+      "segments": [
+        {
+          "id": "elephant2026h2-dev1",
+          "start": 2040474309,
+          "end": 2040479308
+        }
+      ]
+    }
+  ]
+}

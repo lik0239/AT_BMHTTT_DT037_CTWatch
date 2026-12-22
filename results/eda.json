@@ -1,0 +1,77 @@
+{
+  "unique_certs": 82940,
+  "precert_ratio": 0.6595,
+  "san_count": {
+    "count": 82940.0,
+    "mean": 1.61,
+    "std": 4.13,
+    "min": 0.0,
+    "25%": 1.0,
+    "50%": 1.0,
+    "75%": 2.0,
+    "max": 100.0
+  },
+  "validity_days": {
+    "count": 82940.0,
+    "mean": 43.1,
+    "std": 44.3,
+    "min": 0.5,
+    "50%": 31.0,
+    "90%": 90.0,
+    "max": 397.0
+  },
+  "share_le_by_cert": 0.2134,
+  "share_le_by_domain": 0.3221,
+  "top5_by_cert": {
+    "Amazon": 0.3223,
+    "Let's Encrypt": 0.2134,
+    "Google Trust Services": 0.1823,
+    "DigiCert Inc": 0.1646,
+    "ZeroSSL GmbH": 0.0407
+  },
+  "top5_by_domain": {
+    "Google Trust Services": 0.4492,
+    "Let's Encrypt": 0.3221,
+    "ZeroSSL GmbH": 0.082,
+    "DigiCert Inc": 0.0415,
+    "GoDaddy.com, Inc.": 0.0306
+  },
+  "hhi_by_cert": 2131.2,
+  "hhi_by_domain": 3162.2,
+  "n_issuer_orgs": 41,
+  "top3_by_log": {
+    "Cloudflare Nimbus2026": {
+      "Amazon": 0.381,
+      "DigiCert Inc": 0.23,
+      "Let's Encrypt": 0.181
+    },
+    "Google Argon2026h2": {
+      "Amazon": 0.329,
+      "Google Trust Services": 0.256,
+      "DigiCert Inc": 0.183
+    },
+    "Sectigo Elephant2026h2": {
+      "Let's Encrypt": 0.349,
+      "Amazon": 0.271,
+      "Google Trust Services": 0.145
+    }
+  },
+  "names_per_run": {
+    "dev": 16850,
+    "run1": 30289,
+    "run2": 39586,
+    "run3": 35172
+  },
+  "tld_top10": {
+    "dev": 42685,
+    "com": 24256,
+    "net": 14321,
+    "eu": 3170,
+    "site": 2814,
+    "cn": 1705,
+    "org": 1438,
+    "app": 1106,
+    "de": 930,
+    "cloud": 689
+  }
+}

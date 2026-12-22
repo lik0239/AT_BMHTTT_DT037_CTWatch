@@ -1,0 +1,70 @@
+{
+  "dev": {
+    "entries": 15000,
+    "parse_errors": 0,
+    "unique_certs": 13736,
+    "cross_log_duplicates": 1264,
+    "name_occurrences": 20858,
+    "dropped_non_hostname": 0,
+    "unique_fqdn": 16850,
+    "unique_registered_domains": 4567,
+    "idn_fqdn": 6,
+    "wildcard_fqdn": 3929,
+    "segments": [
+      "argon2026h2-dev1",
+      "elephant2026h2-dev1",
+      "nimbus2026-dev1"
+    ]
+  },
+  "run1": {
+    "entries": 30000,
+    "parse_errors": 0,
+    "unique_certs": 26222,
+    "cross_log_duplicates": 3778,
+    "name_occurrences": 40929,
+    "dropped_non_hostname": 11,
+    "unique_fqdn": 30289,
+    "unique_registered_domains": 7401,
+    "idn_fqdn": 18,
+    "wildcard_fqdn": 6377,
+    "segments": [
+      "argon2026h2-s1",
+      "elephant2026h2-s1",
+      "nimbus2026-s1"
+    ]
+  },
+  "run2": {
+    "entries": 30000,
+    "parse_errors": 0,
+    "unique_certs": 29027,
+    "cross_log_duplicates": 973,
+    "name_occurrences": 49535,
+    "dropped_non_hostname": 12,
+    "unique_fqdn": 39586,
+    "unique_registered_domains": 7946,
+    "idn_fqdn": 27,
+    "wildcard_fqdn": 9995,
+    "segments": [
+      "argon2026h2-s2",
+      "elephant2026h2-s2",
+      "nimbus2026-s2"
+    ]
+  },
+  "run3": {
+    "entries": 30000,
+    "parse_errors": 0,
+    "unique_certs": 27691,
+    "cross_log_duplicates": 2309,
+    "name_occurrences": 43363,
+    "dropped_non_hostname": 6,
+    "unique_fqdn": 35172,
+    "unique_registered_domains": 11020,
+    "idn_fqdn": 31,
+    "wildcard_fqdn": 6895,
+    "segments": [
+      "argon2026h2-s3",
+      "elephant2026h2-s3",
+      "nimbus2026-s3"
+    ]
+  }
+}

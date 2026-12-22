@@ -1,0 +1,12 @@
+fp_category,abl_no_shortguard,baseline,ctwatch
+brand_owned,3,0,3
+content_reference,2,0,2
+ct_monitoring_test,1,0,1
+dictionary_collision,11,1,11
+folding_artifact,2,0,2
+other_company,7,4,6
+random_hex,13,0,0
+random_words,2,0,2
+service_subdomain,4,0,4
+short_brand_noise,16,11,0
+user_named_service,1,0,1

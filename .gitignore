@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+logs/
+# Dữ liệu chứng thư/tên miền có thể tái tạo từ configs/*.json; chỉ giữ manifest
+data/raw/certs/*.parquet
+data/raw/certs/_smoke/
+data/raw/certs_dev/*.parquet
+data/processed/
